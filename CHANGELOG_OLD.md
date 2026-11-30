@@ -1,8 +1,12 @@
 # Older changes
+## 1.4.2 (2025-12-04)
+
+- (Scrounger) connection timeout bug fix
+
+
 ## 1.4.1 (2025-12-02)
 
 - (Scrounger) session expired bug fix
-
 
 ## 1.4.0 (2025-12-01)
 
